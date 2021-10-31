@@ -1,5 +1,3 @@
-# ClickHouse Stocks Analytics Reader API
-
 - **Type**: API docs
 - **Authors**: Andrey Volkov
 - **Version**: 1.0
