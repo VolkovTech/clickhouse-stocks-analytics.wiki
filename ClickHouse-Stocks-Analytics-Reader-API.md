@@ -94,13 +94,13 @@ Note: `columns` property presented as enum, `companies` - regular string.
 }
 ```
 
-### `/stocks/aggregate`
+### `/stocks/aggregation`
 
 **Description**: Return aggregate result of stocks.
 
 **Method**: `GET`
 
-**Body**: `StocksAggregateSearchDto`
+**Body**: `StocksAggregatedSearchDto`
 
 ```json
 {
@@ -131,7 +131,7 @@ enum class AggregateFunction {
 }
 ```
 
-**Response**: `Map<String, AggregateResultDto`, map used for grouping result by company name.
+**Response**: `Map<String, AggregatedResultDto`, map used for grouping result by company name.
 
 ```json
 {
