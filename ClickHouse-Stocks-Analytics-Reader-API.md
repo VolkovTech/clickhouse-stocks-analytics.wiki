@@ -96,7 +96,7 @@ Note: `columns` property presented as enum, `companies` - regular string.
 
 ### `/stocks/aggregation`
 
-**Description**: Return aggregate result of stocks.
+**Description**: Return aggregated result of stocks for each column in database.
 
 **Method**: `GET`
 
