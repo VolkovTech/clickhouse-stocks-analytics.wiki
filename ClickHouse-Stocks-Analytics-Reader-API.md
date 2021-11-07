@@ -14,10 +14,17 @@ This is a description of API for `ClickHouse Stocks Analytics Reader` backend ap
 
 **Method**: `GET`
 
-**Response**: `List<String>`
+**Response**: `List<CompanyDto>`
 
 ```json
-["MMM", "APPL"]
+[
+  {
+    "name": "MMM"
+  }, 
+  {
+    "name": "APPL"
+  }
+]
 ```
 
 
