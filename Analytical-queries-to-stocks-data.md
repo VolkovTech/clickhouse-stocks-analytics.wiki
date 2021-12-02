@@ -44,3 +44,11 @@ group by company, volume
 order by turnover desc
 limit 100
 ```
+7) Select all the highest rates of all companies in the Q4 2012
+```
+select company, max(high) as highest
+from stocks_analytics.stocks
+where date > '2012-10-01' and date < '2012-12-31'
+group by company
+order by highest desc
+```
