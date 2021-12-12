@@ -57,7 +57,8 @@ Stocks analytics for single company:
 
 1. user selects dateStart, dateEnd, company, columns
 2. application shows charts for selected columns
-3. Aggregated analytics for single company:
+
+Aggregated analytics for single company:
 
 1. user selects dateStart, dateEnd, company, aggregate function
 2. application shows result of aggregate function for each column
