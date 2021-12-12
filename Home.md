@@ -51,6 +51,17 @@ The user will be provided with 2 interfaces to access stocks data stored in Clic
 2. user selects the companies (one or more in the list of 500 companies)
 3. user discover the charts on open, high, low, close prices for selected companies
 
+### Android application screens
+
+Stocks analytics for single company:
+
+1. user selects dateStart, dateEnd, company, columns
+2. application shows charts for selected columns
+3. Aggregated analytics for single company:
+
+1. user selects dateStart, dateEnd, company, aggregate function
+2. application shows result of aggregate function for each column
+
 ## Project planning
 
 - 1 week - prepare project infrastructure
