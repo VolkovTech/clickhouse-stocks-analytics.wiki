@@ -67,16 +67,66 @@ GROUP BY
 ORDER BY volume desc
 ```
 
-## Max High prices [TOP 10]
+## Avg Open
+
+![](https://github.com/VolkovTech/clickhouse-stocks-analytics/blob/main/.document/img/4_avg_open.png)
 
 ```sql
+SELECT
+    $timeSeries as t,
+    company,
+    avg(open) as open
+FROM $table
 
+WHERE
+    $timeFilter
+    and company in ($company)
+GROUP BY
+    t,
+    company
+ORDER BY open desc
 ```
 
 
-## Max High prices [TOP 10]
+## Open quantile 0.75 [$company]
+
+![](https://github.com/VolkovTech/clickhouse-stocks-analytics/blob/main/.document/img/5_open_75.png)
 
 ```sql
+SELECT
+    $timeSeries as t,
+    company,
+    quantile(0.75)(high) as high
+FROM $table
+
+WHERE
+    $timeFilter
+    and company in ($company)
+GROUP BY
+    t,
+    company
+ORDER BY high desc
+
+```
+
+## Low quantile 0.75 [$company]
+
+![](https://github.com/VolkovTech/clickhouse-stocks-analytics/blob/main/.document/img/6_low_95.png)
+
+```sql
+SELECT
+    $timeSeries as t,
+    company,
+    quantile(0.75)(low) as low
+FROM $table
+
+WHERE
+    $timeFilter
+    and company in ($company)
+GROUP BY
+    t,
+    company
+ORDER BY low desc
 
 ```
 
