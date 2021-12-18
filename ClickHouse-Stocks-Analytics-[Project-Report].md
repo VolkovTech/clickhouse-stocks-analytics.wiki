@@ -4,8 +4,15 @@ The project for "Advanced Databases" class on "System and Software Engineering" 
 ## Table of Contents
 
 - [Project Proposal](#project_proposal)
+- Applications
+- Infrastructure
+- Database Design
+- Grafana
+- Android Application
+- ClickHouse effectiveness
+- Conclusion
 
-<a href="#project_proposal">pookie</a>
+<a href="#project_proposal"></a>
 ## Project proposal
 
 ### Project goal
