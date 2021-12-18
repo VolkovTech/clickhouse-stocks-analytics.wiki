@@ -1,24 +1,24 @@
-# ClickHouse Stocks Analytics
-
 The project for "Advanced Databases" class on "System and Software Engineering" master program at HSE University.
 
 
 ## Table of Contents
 
-- Project Description
+- [Project Proposal](#project_proposal)
 
+<a href="#project_proposal">pookie</a>
+## Project proposal
 
-## Project goal
+### Project goal
 To demonstrate the possibilities of OLAP DBMS ClickHouse for storing and processing stock data
 of companies from S&P 500 rating using Grafana and Android application.
 
-## Group members
+### Group members
 - Andrey Volkov
 - Asgar Zagitov
 - Alina Kolchanova
 - Liana Batalova
 
-## Project description
+### Project description
 
 The project allows users to see stocks data from S&P 500 rating in two formats: Grafana dashboard
 and Android App. The data is stored in DBMS ClickHouse.
@@ -69,7 +69,7 @@ Aggregated analytics for single company:
 1. user selects dateStart, dateEnd, company, aggregate function
 2. application shows result of aggregate function for each column
 
-## Project planning
+### Project planning
 
 - 1 week - prepare project infrastructure
 - 2 weeks - design ClickHouse tables (check different options and make the most effective design decision)
