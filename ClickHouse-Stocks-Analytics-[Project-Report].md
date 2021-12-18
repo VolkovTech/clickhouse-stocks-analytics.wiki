@@ -4,13 +4,13 @@ The project for "Advanced Databases" class on "System and Software Engineering" 
 ## Table of Contents
 
 - [Project Proposal](#project_proposal)
-- Applications
-- Infrastructure
-- Database Design
-- Grafana
-- Android Application
-- ClickHouse effectiveness
-- Conclusion
+- [Applications](#applications)
+- [Infrastructure](#infrastructure)
+- [Database Design](#database-design)
+- [Grafana](#grafana)
+- [Android Application](#android-application)
+- [ClickHouse effectiveness](#clickHouse-effectiveness)
+- [Conclusion](#conclusion)
 
 <a href="#project_proposal"></a>
 ## Project proposal
@@ -84,3 +84,24 @@ Aggregated analytics for single company:
 - 1 week - develop Reader application
 - 1 weeks - develop Android application
 - 1 week - test all project components
+
+<a href="#applications"></a>
+## Applications
+
+<a href="#infrastructure"></a>
+## Infrastructure
+
+<a href="#database-design"></a>
+## Database Design
+
+<a href="#grafana"></a>
+## Grafana
+
+<a href="#android-application"></a>
+## Android Application
+
+<a href="#clickHouse-effectiveness"></a>
+## ClickHouse effectiveness
+
+<a href="#conclusion"></a>
+## Conclusion
