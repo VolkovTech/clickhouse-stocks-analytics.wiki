@@ -2,6 +2,12 @@
 
 The project for "Advanced Databases" class on "System and Software Engineering" master program at HSE University.
 
+
+## Table of Contents
+
+- Project Description
+
+
 ## Project goal
 To demonstrate the possibilities of OLAP DBMS ClickHouse for storing and processing stock data
 of companies from S&P 500 rating using Grafana and Android application.
