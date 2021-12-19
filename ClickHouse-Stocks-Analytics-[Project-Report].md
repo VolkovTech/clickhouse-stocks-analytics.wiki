@@ -316,6 +316,10 @@ insert into stocks_analytics.stocks (company, date, open, high, low, close, volu
 <a href="#grafana"></a>
 ## Grafana
 
+Here we created grafana dashboard that shows different possible analytics queries.
+
+Docs on how to run this dashboard locally: https://github.com/VolkovTech/clickhouse-stocks-analytics/tree/main/.docker
+
 ![](https://github.com/VolkovTech/clickhouse-stocks-analytics/blob/main/.document/img/grafana_dashboard.png)
 
 ### Max High prices [TOP 10]
@@ -338,6 +342,8 @@ GROUP BY
 ORDER BY high desc
 
 ```
+
+This panel shows max high prices in US dollars for TOP 10 companies in randomly generated dataset.
 
 ### High-Low Diff [TOP 10]
 
@@ -363,6 +369,8 @@ ORDER BY diff_high_low desc
 
 ```
 
+This panel shows the difference between high and low prices in US dollars for TOP 10 companies in randomly generated dataset. The data is not that representative, but the select itself is rather complex.
+
 ### Volume
 
 ![](https://github.com/VolkovTech/clickhouse-stocks-analytics/blob/main/.document/img/3_volume.png)
@@ -383,6 +391,8 @@ GROUP BY
 ORDER BY volume desc
 ```
 
+This panel shows the volume in US dollars for selected companies.
+
 ### Avg Open
 
 ![](https://github.com/VolkovTech/clickhouse-stocks-analytics/blob/main/.document/img/4_avg_open.png)
@@ -402,6 +412,8 @@ GROUP BY
     company
 ORDER BY open desc
 ```
+
+This panel shows average open price in US dollars for selected companies.
 
 
 ### Open quantile 0.75 [$company]
@@ -425,6 +437,8 @@ ORDER BY high desc
 
 ```
 
+This panel shows quantile 0.75 for open prices in US dollars for selected companies.
+
 ### Low quantile 0.75 [$company]
 
 ![](https://github.com/VolkovTech/clickhouse-stocks-analytics/blob/main/.document/img/6_low_95.png)
@@ -445,6 +459,10 @@ GROUP BY
 ORDER BY low desc
 
 ```
+
+This panel shows quantile 0.75 for low prices in US dollars for selected companies.
+
+The majority of the queries are rather complex but it executes almost immediately in grafana which indicates of a decent ClickHouse performance.
 
 <a href="#android-application"></a>
 ## Android Application
