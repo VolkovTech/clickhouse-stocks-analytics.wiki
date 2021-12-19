@@ -286,6 +286,14 @@ Column description:
 
 Every column with float value has type `Float32 CODEC(Gorilla, ZSTD(16))` - [Gorilla](https://clickhouse.com/docs/ru/sql-reference/statements/create/table/#create-query-specialized-codecs) codec was used in order to maximize compression for time series, codec [ZSTD](https://clickhouse.com/docs/ru/sql-reference/statements/create/table/#create-query-common-purpose-codecs) with level of 16 was used in order to maximize compression as well
 
+`PARTITION BY toStartOfYear(date)` - partitioning of the data was implemented by year since we have data points for many years
+
+`PRIMARY KEY (company, date)` - combined primary key via company and date columns
+
+`ORDER BY (company, date)` - order is implemented via company and date columns
+
+As a result, even in large datasets we expect decent influence of ClickHouse compression.
+
 ### Sample data
 
 ```sql
