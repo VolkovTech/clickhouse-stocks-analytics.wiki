@@ -267,7 +267,7 @@ Column description:
 
 - `date`
   - date of the S&P 500 rating observation, e.g.: 2016-08-17
-  - `Date CODEC(DoubleDelta, ZSTD(16))` - 
+  - `Date CODEC(DoubleDelta, ZSTD(16))` - [DoubleDelta](https://clickhouse.com/docs/ru/sql-reference/statements/create/table/#create-query-specialized-codecs) was used as efficient codec for working with dates, [ZSTD](https://clickhouse.com/docs/ru/sql-reference/statements/create/table/#create-query-common-purpose-codecs) with level of 16 was used in order to maximize compression for date column
 
 - `open`
   - open price in S&P 500 rating for particular company
@@ -284,7 +284,7 @@ Column description:
 - `volume`
   - number of total stocks in S&P 500 rating for particular company
 
-Every column with float value has type `Float32 CODEC(Gorilla, ZSTD(16))` - 
+Every column with float value has type `Float32 CODEC(Gorilla, ZSTD(16))` - [Gorilla](https://clickhouse.com/docs/ru/sql-reference/statements/create/table/#create-query-specialized-codecs) codec was used in order to maximize compression for time series, codec [ZSTD](https://clickhouse.com/docs/ru/sql-reference/statements/create/table/#create-query-common-purpose-codecs) with level of 16 was used in order to maximize compression as well
 
 ### Sample data
 
